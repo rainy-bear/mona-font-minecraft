@@ -1,6 +1,9 @@
 # mona-font-minecraft
 This is an implementation of the Mona Font color emojis into Minecraft.<br>
-Mona Font repo: https://github.com/MonadABXY/mona-font <br><br>
+Mona Font repo: https://github.com/MonadABXY/mona-font <br>
+
+https://github.com/user-attachments/assets/7a04eb57-13c9-4580-a6c3-caf7591c81f3
+
 **Download Resource Packs from releases:** https://github.com/rainy-bear/mona-font-minecraft/releases <br>
 <hr>
 (1) Try the command in <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/example.txt">example.txt</a> to see if it renders.<br><br>
