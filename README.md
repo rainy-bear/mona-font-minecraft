@@ -8,10 +8,18 @@ https://github.com/user-attachments/assets/7a04eb57-13c9-4580-a6c3-caf7591c81f3
 <hr>
 (1) Try the command in <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/example.txt">example.txt</a> to see if it renders.<br><br>
 
-(2) Mona color emojis are the wrong size to look good with default Minecraft re-sizing for all GUI scales.<br>
-To solve that issue, use different versions depending on GUI scale:<br>
-2 and 4 use pack "2N"<br>
-3 use pack "2N+1"<br><br>
+(2) Mona color emojis are the wrong size (12×12 px) to look good with default Minecraft rendering (8×8px, rescaled up by GUI scale or rendered at more pixels if using a .ttf provider).<br>
+The solution for this is to use the following idea:<br>
+* GUI 1 is 8px, so it cannot display a 12px file without downsizing it :(
+* GUI 2 is 16px, so use 75% size resulting in 12px which is 1:1
+* GUI 3 is 24px, so use 100% size resulting in 24px which is 2:1
+* GUI 4 is 32px so use 75% size resulting in 24px which is 2:1<br><br>
+=>GUI 1 should use pack "2n+1"   <img width="48" height="48" alt="pack" src="https://github.com/user-attachments/assets/0f838305-8fad-457c-9acf-83575656bf1b" />.<br>
+=>GUI 2 and 4 should use pack "2n" <img width="48" height="48" alt="pack" src="https://github.com/user-attachments/assets/97eafc0d-3feb-4361-ab15-a806b101f940" />.<br>
+<br>
+
+Sadly, I am not aware of any way to automatically do this GUI-scale based resizing with resource packs.<br><br>
+
 
 (3) Due to the GUI scale compatibility issues, the pack uses private-use areas of unicode so it doesn't potentially degrade regular unicode.<br>
 The mapping is documented in  <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/mapping.txt">mapping.txt</a><br><br>
