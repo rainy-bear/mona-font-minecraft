@@ -13,7 +13,7 @@ The solution for this is to use the following idea:<br>
 * GUI 2 is 16px, so use 75% size resulting in 12px which is 1:1
 * GUI 3 is 24px, so use 100% size resulting in 24px which is 2:1
 * GUI 4 is 32px so use 75% size resulting in 24px which is 2:1<br><br>
-=>GUI 1 should use pack "2n+1"   <img width="48" height="48" alt="pack" src="https://github.com/user-attachments/assets/0f838305-8fad-457c-9acf-83575656bf1b" />.<br>
+=>GUI 3 should use pack "2n+1"   <img width="48" height="48" alt="pack" src="https://github.com/user-attachments/assets/0f838305-8fad-457c-9acf-83575656bf1b" />.<br>
 =>GUI 2 and 4 should use pack "2n" <img width="48" height="48" alt="pack" src="https://github.com/user-attachments/assets/97eafc0d-3feb-4361-ab15-a806b101f940" />.<br>
 <br>
 
