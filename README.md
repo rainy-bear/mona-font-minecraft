@@ -17,10 +17,11 @@ The solution for this is to use the following idea:<br>
 <br>
 
 Sadly, I am not aware of any way to automatically do this GUI-scale based resizing with resource packs.<br>
-Due to the GUI scale compatibility issues, the pack uses private-use areas of unicode so it doesn't potentially degrade regular unicode.<br>
-The mapping is documented in  <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/mapping.txt">mapping.txt</a><br>
+For some reason, setting the mona font color emoji ttf as a provider does not result in Minecraft recognizing them and rendering them. If this is fixable, it might be a better implementation. <br>
+Due to the GUI scale compatibility issues, the pack uses private-use areas of unicode so it doesn't potentially degrade the aesthetics of the regular unicode.<br>
+The unicode re-mapping is documented in  <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/mapping.txt">mapping.txt</a><br>
 <hr>
-Using the command in <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/Command_Block.txt">Command_Block.txt</a> at GUI scale 4 looks like this:
+Using the command in <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/Command_Block.txt">Command_Block.txt</a> at GUI scale 4:
 
 https://github.com/user-attachments/assets/7a04eb57-13c9-4580-a6c3-caf7591c81f3
 
