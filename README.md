@@ -6,7 +6,7 @@ This is an **unofficial** implementation of the <a href="https://github.com/Mona
 <hr>
 Try the command in <a href="https://github.com/rainy-bear/mona-font-minecraft/blob/main/example.txt">example.txt</a> to see if it renders.<br><br>
 
-Mona color emojis are the wrong size (12×12 px) to look good with default Minecraft rendering (8×8px, rescaled up by GUI scale or rendered at more pixels if using a .ttf provider).<br>
+Mona color emojis are the wrong size (12×12 px) to look good with default Minecraft rendering (8×8px, rescaled up by GUI scale or rendered at the increased resolution if using a .ttf provider).<br>
 The solution for this is to use the following idea:<br>
 * GUI 1 is 8px, so it cannot display a 12px file without downsizing it :(
 * GUI 2 is 16px, so use 75% size resulting in 12px which is 1:1
